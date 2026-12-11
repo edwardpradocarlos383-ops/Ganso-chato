@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ganso",
+  "version": "1.0.0",
+  "name": "Ganso Irritante",
+  "description": "Um ganso imortal que existe para te irritar. Quack quack. Use /ganso invocar",
+  "icon": "assets/ganso/icon.png",
+  "environment": "*",
+  "license": "MIT",
+  "entrypoints": {
+    "main": ["com.ganso.GansoMod"],
+    "client": ["com.ganso.client.GansoClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
